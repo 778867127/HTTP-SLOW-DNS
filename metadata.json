@@ -1,0 +1,6 @@
+{
+  "name": "مسار DNS",
+  "description": "تطبيق VPN يدعم بروتوكول DNSTT عبر DoH و DoT و UDP مع إدارة ملفات الخوادم وفحص المحللات وسجل النفق المباشر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
